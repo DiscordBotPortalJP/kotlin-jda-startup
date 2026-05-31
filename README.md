@@ -1,30 +1,32 @@
 # kotlin-jda-startup
+
 HerokuでKotlin/JDAを始めるテンプレート
 
-# Usage
+# 使い方
 
-### Create app
-Visit [Heroku DashBoard](https://dashboard.heroku.com/new-app) and create new app with name you like.
+### アプリを作成する
 
-### Set Discord Token on Heroku app
-`app page` > `Setting` > `Config Vars` > `Reveal Config Vars`
+[Heroku Dashboard](https://dashboard.heroku.com/new-app) を開き、任意の名前で新しいアプリを作成します。
 
-KEY: `DISCORD_BOT_TOKEN`
+### Discord Bot Token を Heroku アプリに設定する
 
-VALUE: Your discord bot token
+`app page` > `Setting` > `Config Vars` > `Reveal Config Vars` を開き、次の値を追加します。
 
-click `Add`
+- KEY: `DISCORD_BOT_TOKEN`
+- VALUE: 自分の Discord Bot Token
 
-### Deploy
+入力後、`Add` をクリックします。
 
-At first, create your own repository from `Use this template` and note the name.
+### デプロイする
 
-After that `app page` > `Deploy` > `Deployment method` > Click `GitHub`.
+まず `Use this template` から自分のリポジトリを作成し、リポジトリ名を控えます。
 
-Input your repo name on the field in `Connect to GitHub` section to search, then click `connect`.
+次に `app page` > `Deploy` > `Deployment method` で `GitHub` をクリックします。
 
-Make sure the branch was you want to deploy certainly.
+`Connect to GitHub` の入力欄で自分のリポジトリ名を検索し、`connect` をクリックします。
 
-Click `Enable Automatic Deploy` and `Deploy Branch`.
+デプロイしたい branch が選ばれていることを確認します。
 
-After few minutes, your bot will be active.
+`Enable Automatic Deploy` と `Deploy Branch` をクリックします。
+
+数分後、Bot が起動します。
